@@ -160,6 +160,8 @@ TODO: review the links below
 
 - [[YouTube] Building a Headless Ecommerce Store with Tailwind CSS, Shopify, and Next.js - Tailwind Labs](https://www.youtube.com/watch?v=xNMYz74zNHM) (2021/07/21)
 
+- [[GitHub] shadcn-ui/cn](https://github.com/shadcn-ui/cn) - cn is a new engine for Tailwind class merging and conflict resolution. It replaces tailwind-merge and clsx. Same APIs. Full parity. And it is 30× faster.
+
 <!--
 
 packages installed related to the next.js v16
